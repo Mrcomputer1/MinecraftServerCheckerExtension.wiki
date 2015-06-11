@@ -7,5 +7,6 @@
 [\[v1.0.5\]](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/wiki/Change-Log-for:-v1.0.5)
 
 ### News
+* \[11/06/2015\] Added comments to website using [Disqus](http://disqus.com/websites/)! Comment [here](http://mrcomputer1.github.io/MinecraftServerCheckerExtension/Comment.html)
 * \[07/06/2015\] Update [v1.0.5fix](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/wiki/Change-Log-for:-v1.0.5fix)
 * \[07/06/2015\] Update [v1.0.5](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/wiki/Change-Log-for:-v1.0.5)
