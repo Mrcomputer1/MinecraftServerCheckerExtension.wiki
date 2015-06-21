@@ -1,0 +1,1 @@
+* Boolean IS blocks <https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/issues/2>
