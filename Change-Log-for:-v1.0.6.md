@@ -1,4 +1,4 @@
-* Added a warning if the system is not working!
+* Added a warning if the api is not working!
 
 Version: **1.0.6**
 
