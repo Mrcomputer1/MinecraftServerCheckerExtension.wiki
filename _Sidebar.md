@@ -9,7 +9,7 @@
 [\[v1.0.5fix\]](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/wiki/Change-Log-for:-v1.0.5fix)
 
 ### News
-* \[12/07/2015\] Update [v1.0.7](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/wiki/Change-Log-for:-v1.0.7
+* \[12/07/2015\] Update [v1.0.7](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/wiki/Change-Log-for:-v1.0.7)
 * \[28/06/2015\] Update [v1.0.6](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/wiki/Change-Log-for:-v1.0.6)
 * \[21/06/2015\] Added TODO list [here](todo)
 * \[11/06/2015\] Added comments to website using [Disqus](http://disqus.com/websites/)! Comment [here](http://mrcomputer1.github.io/MinecraftServerCheckerExtension/Comment.html)
