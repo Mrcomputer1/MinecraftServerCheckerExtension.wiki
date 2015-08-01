@@ -2,7 +2,7 @@
 [\[#02\] "is" blocks should be booleans](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/issues/2)
 
 ### New Updates
-[\[v1.0.8\]](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/wiki/Change-log-for:-v1.0.8)
+[\[v1.0.8\]](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/releases/tag/v1.0.8)
 
 [\[v1.0.7\]](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/wiki/Change-Log-for:-v1.0.7)
 
@@ -11,7 +11,7 @@
 [\[v1.0.5fix\]](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/wiki/Change-Log-for:-v1.0.5fix)
 
 ### News
-* \[1/08/2015\] Update [v1.0.8](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/wiki/Change-Log-for:-v1.0.8)
+* \[1/08/2015\] Update [v1.0.8](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/releases/tag/v1.0.8)
 * \[12/07/2015\] Update [v1.0.7](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/wiki/Change-Log-for:-v1.0.7)
 * \[28/06/2015\] Update [v1.0.6](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/wiki/Change-Log-for:-v1.0.6)
 * \[21/06/2015\] Added TODO list [here](todo)
