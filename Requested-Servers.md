@@ -1,2 +1,4 @@
-* Name | IP | Website | Requested time | Added time | Added to this list time
-* totalfreedom | play.totalfreedom.me | totalfreedom.boards.net | 25/10/2015 | (Not yet added) | 21/11/2015
+Name | IP | Website | Comment 
+---- | -- | ------- | -------
+totalfreedom | play.totalfreedom.me | totalfreedom.boards.net | Ignored
+Hypixel | mc.hypixel.net | hypixel.net | Added in v1.0.11
