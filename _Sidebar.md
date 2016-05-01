@@ -1,16 +1,20 @@
 ### Issues that need help
 [\[#02\] "is" blocks should be booleans](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/issues/2)
 
-### New Updates
+### New Updates (5 Recent)
+[\[v1.0.11\]](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/releases/tag/v1.0.11)
+
+[\[v1.0.10\]](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/releases/tag/v1.0.10)
+
 [\[v1.0.9\]](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/releases/tag/v1.0.9)
 
 [\[v1.0.8\]](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/releases/tag/v1.0.8)
 
 [\[v1.0.7\]](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/wiki/Change-Log-for:-v1.0.7)
 
-[\[v1.0.6\]](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/wiki/Change-Log-for:-v1.0.6)
-
-### News
+### News (10 Recent Items)
+* \[1/05/2015\] Update [v1.0.11](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/releases/tag/v1.0.11)
+* \[?\] Update [v1.0.10](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/releases/tag/v1.0.10)
 * \[22/08/2015\] Update [v1.0.9](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/releases/tag/v1.0.9)
 * \[1/08/2015\] Update [v1.0.8](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/releases/tag/v1.0.8)
 * \[12/07/2015\] Update [v1.0.7](https://github.com/Mrcomputer1/MinecraftServerCheckerExtension/wiki/Change-Log-for:-v1.0.7)
